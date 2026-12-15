@@ -1,6 +1,12 @@
 # GROUNDMINDS Conditional Balance V2
 
-Self-contained, machine-checked finite-probability note: cardinality compression (MR14), relative entropy and conditional balance (MR15), score dynamics (MR16), and the finite hypothesis-space certificate `finite_balance_certificate`. Expository statements (no proofs) are in **`Paper1_Conditional_Balance.md`**; proofs live only in **`GROUNDMINDS_Conditional_Balance_V2.lean`**.
+Self-contained, machine-checked finite-probability note: cardinality compression (MR14), relative entropy and conditional balance (MR15), score dynamics (MR16), and the finite hypothesis-space certificate `finite_balance_certificate`.
+
+| Artifact | Role |
+|----------|------|
+| **`Conditional_Balance_Verified.pdf`** | Standalone paper (6 pages) for readers |
+| **`GROUNDMINDS_Conditional_Balance_V2.lean`** | Machine-checked proofs (certificate source) |
+| **`Paper1_Conditional_Balance.md`** | Short theorem outline (optional) |
 
 ## Roles
 
@@ -37,12 +43,14 @@ lake build
 lake env lean GROUNDMINDS_Conditional_Balance_V2.lean
 ```
 
-## Git lab (recommended)
+## Repository
+
+Standalone project: **`Cognitivephysics/groundminds-conditional-balance-v2`** (not Friendship Bread).
 
 ```bash
-git init
-git add lean-toolchain lakefile.lean lake-manifest.json .gitignore README.md scripts/ GROUNDMINDS_Conditional_Balance_V2.lean
-git add verification_certificate.txt   # after a passing verify
+git clone https://github.com/Cognitivephysics/groundminds-conditional-balance-v2.git
+cd groundminds-conditional-balance-v2
+./scripts/verify.sh
 ```
 
-Do not commit `.lake/` or `lake-packages/` build trees (see `.gitignore`).
+Releases: Git tag `v1.0.0-verified` + [`RELEASE_MANIFEST.json`](RELEASE_MANIFEST.json). Do not commit `.lake/` (see `.gitignore`).
