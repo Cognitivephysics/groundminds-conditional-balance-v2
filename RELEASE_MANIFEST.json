@@ -1,6 +1,8 @@
 {
   "product": "GROUNDMINDS Conditional Balance V2",
+  "program": "Cognitive Physics",
   "organization": "https://github.com/Cognitivephysics",
+  "organization_slug": "Cognitivephysics",
   "repository": "https://github.com/Cognitivephysics/groundminds-conditional-balance-v2",
   "release_tag": "v1.0.1-verified",
   "proof_release_tag": "v1.0.0-verified",

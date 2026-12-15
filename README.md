@@ -1,5 +1,7 @@
 # GROUNDMINDS Conditional Balance V2
 
+**Cognitive Physics** verified mathematics — published under the [**Cognitivephysics**](https://github.com/Cognitivephysics) GitHub organization as its **own** repository (not inside Friendship Bread).
+
 Self-contained, machine-checked finite-probability note: cardinality compression (MR14), relative entropy and conditional balance (MR15), score dynamics (MR16), and the finite hypothesis-space certificate `finite_balance_certificate`.
 
 | Artifact | Role |
