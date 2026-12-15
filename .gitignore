@@ -5,6 +5,7 @@
 *.trace
 *.hash
 .DS_Store
+.gh-config/
 *.log
 build.log
 build_retry.log

@@ -1,7 +1,7 @@
 {
   "product": "GROUNDMINDS Conditional Balance V2",
-  "organization": "https://github.com/Cognitivephysics",
-  "repository": "https://github.com/Cognitivephysics/groundminds-conditional-balance-v2",
+  "organization": "https://github.com/joemindfilms",
+  "repository": "https://github.com/joemindfilms/groundminds-conditional-balance-v2",
   "release_tag": "v1.0.1-verified",
   "proof_release_tag": "v1.0.0-verified",
   "lean_toolchain": "leanprover/lean4:v4.24.0",

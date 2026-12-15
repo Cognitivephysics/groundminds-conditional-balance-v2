@@ -45,10 +45,10 @@ lake env lean GROUNDMINDS_Conditional_Balance_V2.lean
 
 ## Repository
 
-Standalone project: **`Cognitivephysics/groundminds-conditional-balance-v2`** (not Friendship Bread).
+Standalone project: **`joemindfilms/groundminds-conditional-balance-v2`** (not Friendship Bread).
 
 ```bash
-git clone https://github.com/Cognitivephysics/groundminds-conditional-balance-v2.git
+git clone https://github.com/joemindfilms/groundminds-conditional-balance-v2.git
 cd groundminds-conditional-balance-v2
 ./scripts/verify.sh
 ```
