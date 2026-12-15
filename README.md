@@ -53,4 +53,4 @@ cd groundminds-conditional-balance-v2
 ./scripts/verify.sh
 ```
 
-Releases: Git tag `v1.0.0-verified` + [`RELEASE_MANIFEST.json`](RELEASE_MANIFEST.json). Do not commit `.lake/` (see `.gitignore`).
+Releases: **`v1.0.1-verified`** (paper + pins); proofs unchanged since **`v1.0.0-verified`**. See [`RELEASE_MANIFEST.json`](RELEASE_MANIFEST.json). Do not commit `.lake/` (see `.gitignore`).
